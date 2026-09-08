@@ -1,3 +1,4 @@
+
 # Ex.No.10
 ## Content Creation (Reports, Articles, Case Studies, etc.) Using Prompt Patterns
 
@@ -37,6 +38,7 @@ Prompt patterns help guide AI models in producing relevant, accurate, and struct
 ○	Coherence: Is the generated content logical and structured?
 ○	Creativity/Originality: Is the content engaging and fresh?
 ○	Accuracy: Is the content factually accurate (for reports and case studies)?
+
 ○	Tone and Style: Does the content match the intended tone (formal, creative, educational)?
 ________________________________________
 Test Case Scenarios for Content Generation: (USE ANY 2)
@@ -72,3 +74,61 @@ content generation scenarios:
 * **Answer Engineering:** Provide explicit formatting and structure requirements.
 * **Fact Checklist:** Ensure correctness by verifying claims and data.
 * **Tail Generation:** Extend or continue content logically.
+* **Menu Actions:** Present multiple paths and guide the AI to select one.
+* **Semantic Filtering:** Control tone, vocabulary, and formality.
+
+## Content Types
+
+* Business Reports
+* Case Studies
+* Articles
+* Creative Stories
+
+## Scenario 1: Business Report on Market Trends
+
+## First Draft (Basic Prompt Output)
+
+The global market is experiencing shifts due to technological advancement, consumer preferences, and economic conditions. North America holds the largest market share, followed by Europe and Asia-Pacific. Emerging regions show potential for future growth.
+
+### Data Table Example
+
+| Region               | Market Share (%) |
+| -------------------- | ---------------- |
+| North America        | 35               |
+| Europe               | 25               |
+| Asia-Pacific         | 20               |
+| Latin America        | 10               |
+| Middle East & Africa | 10               |
+
+## Example
+
+## **Prompt:** 
+"Generate a short summary of current global market trends."
+## **Expected Output:** 
+"Global markets are changing with North America leading, followed by Europe and Asia-Pacific. Growth is influenced by technology adoption and consumer behavior."
+
+## Scenario 2: Creative Writing - Sci-Fi Short Story
+
+### First Draft (Basic Prompt Output)
+
+In the year 3025, humans lived alongside intelligent machines. Cities floated above the clouds and interstellar travel was common. A young explorer named Kai discovered an unknown signal from beyond the galaxy.
+
+## Example
+
+## **Prompt:** 
+"Write the opening paragraph of a sci-fi story set in the year 3025."
+## **Expected Output:** 
+"The world had transformed into a network of floating cities and star-traveling vessels. Kai, a young explorer, intercepted a mysterious signal coming from beyond known space."
+
+## Scenario 2: Creative Sci-Fi Short Story (Serious & Futuristic)
+
+## First Draft (Basic Prompt Output)
+
+In the year 2189, Earth faced resource exhaustion. Humanity built "Astra-9," the first deep-space colony station orbiting Proxima Centauri. Commander Elara Kade, a trained astrophysicist, oversaw a team of scientists searching for a sustainable exoplanet. During a routine scan, the team detected a faint artificial signal from an uncharted star system. The signal contained repeating prime number sequences, indicating intelligent origin. The mission crew debated whether to respond or observe silently.
+
+## Refinement Using Query Decomposition
+
+1. **Setting:** Deep space colony station Astra-9.
+2. **Protagonist:** Commander Elara Kade.
+3. **Conflict:** Discovery of an alien signal.
+4. **Choice:** Respond or remain silent.
