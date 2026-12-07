@@ -2,9 +2,8 @@
 # Ex.No.10
 ## Content Creation (Reports, Articles, Case Studies, etc.) Using Prompt Patterns
 
-## Date: 08/09/2026
-## NAME : B V REVANTH KUMAR
-## Reg No: 212224240023
+## NAME : Rakesh Kumar
+## Reg No: 212225060216
 ## Aim:
 To demonstrate how various prompting techniques (query decomposition, decision-making, semantic filtering, etc.) can be employed to create content such as reports, articles, case studies, or creative works like comic books, using ChatGPT or similar models. The objective is to highlight how different prompt structures affect the content's quality, coherence, and structure.
 
